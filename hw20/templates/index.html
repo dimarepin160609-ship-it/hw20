@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Читач файлів</title>
+</head>
+<body>
+    <h1>Завантажте текстовий файл</h1>
+    <form method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".txt">
+        <button type="submit">Прочитати</button>
+    </form>
+
+    {% if content %}
+        <hr>
+        <h3>Вміст файлу:</h3>
+        <pre>{{ content }}</pre>
+    {% endif %}
+</body>
+</html>
